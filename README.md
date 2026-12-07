@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>测试下载专用网站（阿也）（阿也）（阿也）（阿也）（阿也）</title>
+<title>测试下载专用网站（阿也）</title>
 <style>
   :root{
     --bg:#0b1020;
