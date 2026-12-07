@@ -106,7 +106,7 @@
 
 <div class="wrap">
   <div class="card">
-    <h1>测试下载专用网站（阿也）（阿也）（阿也）（阿也）</h1>
+    <h1>测试下载专用网站（阿也）</h1>
     <p class="sub">仅用于下载功能测试，所有文件均在本地即时生成，不上传、不存储。</p>
 
     <div class="grid" id="grid">
