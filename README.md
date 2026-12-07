@@ -1,4 +1,3 @@
-[测试网站.html](https://github.com/user-attachments/files/35970180/default.html)
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -155,7 +154,7 @@
 
     json() {
       const obj = {
-        site: '测试下载专用网站（阿也）（阿也）（阿也）（阿也）',
+        site: '测试下载专用网站（阿也）',
         purpose: 'download-test',
         generatedAt: new Date().toISOString(),
         sample: {
@@ -257,4 +256,5 @@
 })();
 </script>
 </body>
-</html># -WW-llllly-.github.io
+</html>[测试网站.html](https://github.com/user-attachments/files/35970502/default.html)
+# -WW-llllly-.github.io
